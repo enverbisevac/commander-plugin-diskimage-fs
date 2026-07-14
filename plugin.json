@@ -1,0 +1,19 @@
+{
+  "name": "diskimage-fs",
+  "version": "1.0.0",
+  "protocol": 1,
+  "description": "Browse disk images and foreign filesystems (ISO, FAT, NTFS, ext, HFS, VHD, VMDK, …) as a read-only filesystem via 7-Zip. Requires 7z/7zz/7za on PATH.",
+  "exec": ["python3", "./diskimagefs.py"],
+  "runtime": { "kind": "python" },
+  "capabilities": {
+    "fs": {
+      "schemes": ["diskimg"],
+      "container_exts": ["iso", "img", "dd", "vhd", "vhdx", "vmdk", "wim", "squashfs"],
+      "read_only": true
+    }
+  },
+  "platforms": ["macos", "linux", "windows"],
+  "publisher": "Commander Community",
+  "homepage": "https://github.com/enverbisevac/commander-plugin-diskimage-fs",
+  "license": "MIT"
+}
